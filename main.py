@@ -1,5 +1,8 @@
+"""Write the one-sentence instant-noodle upgrade to entry.txt."""
+
 import os
 
+# One upgrade only: miso butter, melted into the hot broth.
 ENTRY = (
     "Mash a knob of butter with white miso and melt it into the steaming "
     "broth, turning every strand glossy, caramel-salty and deeply savoury "
